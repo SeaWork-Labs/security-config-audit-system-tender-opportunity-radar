@@ -1,0 +1,19 @@
+display_name: "安全配置核查系统招投标商机雷达"
+display_name_en: "Security Configuration Audit System Tender Radar"
+short_description: "发现安全配置核查系统采购商机，核验核查形态、基线模板与规则库、资产点数与并发授权及验收条款"
+description: "查询以安全配置核查系统（配置核查／基线核查平台与核查一体机）为标的的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖主机、网络设备、操作系统、数据库与中间件的配置基线核查、账户与口令策略检查、配置漂移核查、等保配置核查项，以及系统许可、基线模板库与核查规则库订阅升级、配套实施与验收。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分系统本体采购、授权订阅与规则库续费、配套实施三类业务形态。公告仅写「配置核查」「基线核查」而未披露是采购核查系统还是人工核查服务的，标「核查形态待核验」并列候选。核查对象、基线模板与规则库口径、资产点数与并发任务授权、Agent 对接与部署方式、验收与资质一律以公告原文为准，不预设品牌型号与参数，不评价核查能力，不代为选型、报价或投标。排除等保测评与密评等安全服务、漏洞扫描器与通用安全测试工具、防火墙与 WAF 等防护设备、日志审计与 SOC/SIEM、教学实训靶场及机房集成总包。"
+default_prompt: "使用 $security-config-audit-system-tender-opportunity-radar 查找安全配置核查系统采购商机，并依据公告核验核查形态、核查对象与基线模板库、资产点数与并发任务授权及部署验收条款。"
+examples_zh:
+  - "查全国近30天安全配置核查系统采购的招标公告，先看第1页。"
+  - "核验这份配置核查平台招标是否写明核查对象与基线模板库、资产点数与并发任务授权、Agent对接方式与验收要求。"
+  - "分析近6个月安全配置核查系统公告的地区分布，区分系统本体采购、授权订阅与规则库续费、配套部署实施，说明样本范围与限制。"
+examples_en:
+  - "Find security configuration audit system tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this configuration check platform tender states the check scope, baseline templates, asset and concurrency licences, agent integration and acceptance."
+  - "Analyze the regional distribution of configuration audit system notices over the last six months, separating system procurement, subscriptions and rule library renewals, and deployment, and state the sample limits."
+interface:
+  display_name: "安全配置核查系统招投标商机雷达"
+  short_description: "发现安全配置核查系统采购商机，核验核查形态、基线模板与规则库、资产点数与并发授权及验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $security-config-audit-system-tender-opportunity-radar 查找并核验安全配置核查系统采购商机。"
